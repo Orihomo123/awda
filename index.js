@@ -29,7 +29,7 @@ const REQUIRED_ROLES = {
     BAN:  '1516882266125500468'  
 };
 
-const LOG_CHANNEL_ID = '1523056241394454740'; 
+const LOG_CHANNEL_ID = '1515500872053030942'; 
 
 client.once('ready', async (c) => {
     console.log(`Ready! Logged in as ${c.user.tag}`);
